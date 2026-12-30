@@ -6,9 +6,28 @@ The detector circles each target on the map and reports its range (R), radial ve
 
 ## Demonstrations
 
-| RX gain 40 dB, noise floor −80 dB | RX gain 70 dB, noise floor −50 dB |
-|:---:|:---:|
-| <img src="assets/rxgain_40dB.gif" width="100%" alt="Live detection at 40 dB RX gain"> | <img src="assets/rxgain_70dB.gif" width="100%" alt="Live detection at 70 dB RX gain"> |
+<table>
+<tr>
+<th width="50%">RX gain 40 dB, noise floor −80 dB</th>
+<th width="50%">RX gain 70 dB, noise floor −50 dB</th>
+</tr>
+<tr>
+<td>
+
+
+https://github.com/user-attachments/assets/0b2740eb-d056-4790-8f73-e793abaf7227
+
+
+</td>
+<td>
+
+
+https://github.com/user-attachments/assets/bbb0a7a6-2dd2-42d2-aed6-f261614f2508
+
+
+</td>
+</tr>
+</table>
 
 ### RX gain 40 dB
 
